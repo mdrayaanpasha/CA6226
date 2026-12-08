@@ -160,14 +160,6 @@ public class hillFair{
             String dec_message = decrypt(enc_message, keyMat);
             System.out.println("Decrypted Message: " + dec_message);
 
-            // for (int i = 0; i < keyMat.length; i++) {
-            //     for (int j = 0; j < 3; j++) {
-            //         System.err.println(keyMat[i][j]);
-            //     }
-            // }    
-
-             
-
 
         }
 
