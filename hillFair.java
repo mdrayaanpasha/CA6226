@@ -154,15 +154,11 @@ public class hillFair{
             int[][] keyMat = AlphaToNumKey(Key);
 
             String enc_message = encrypt(plainTextVec, keyMat);
-
-            System.err.println("Encrypted Message: " + enc_message);
+            System.out.println("Encrypted Message: " + enc_message);
 
             String dec_message = decrypt(enc_message, keyMat);
             System.out.println("Decrypted Message: " + dec_message);
 
-
         }
-
-
 
 }

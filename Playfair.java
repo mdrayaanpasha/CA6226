@@ -1,9 +1,8 @@
 
-import java.security.Key;
 import java.util.Scanner;
 
 
-public class Main{
+public class Playfair{
 
     static String allAlpha = "ABCDEFGHIKLMNOPQRSTUVWXYZ".toLowerCase();
     static char mat[][] = new char[5][5];
